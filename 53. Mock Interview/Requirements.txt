@@ -1,0 +1,6 @@
+Need to add these features:
+1) For choosing the type of interview we need to include a technical and communication based interview. Technical based interviews can be specific to a subject that is java, dsa and signal processing. 
+
+2) The system should also check the answer correctness for technical interviews
+
+3) when a user takes up 2-3 mock interviews the comparison between all the interviews be shown to show their progress
